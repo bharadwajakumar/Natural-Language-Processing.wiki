@@ -1,4 +1,4 @@
-## Welcome to the Speech and Natural Language Processing  Course Material!
+### Welcome to the Speech and Natural Language Processing  Course Material!
 
 
 Stanford Deep Learning for Natural Language Processing Slides
