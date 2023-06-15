@@ -1,4 +1,4 @@
-Welcome to the Natural-Language-Processing wiki!
+## Welcome to the Speech and Natural Language Processing  Course Material!
 
 
 Stanford Deep Learning for Natural Language Processing Slides
