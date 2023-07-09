@@ -30,3 +30,9 @@ https://web.stanford.edu/~jurafsky/slp3/
 
 [Jurafsky_3rd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994896/Jurafsky_3rd_edition.pdf)
 
+
+[Joseph Mariani - Language and Speech Processing-Wiley-ISTE (2009).pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995691/Joseph.Mariani.-.Language.and.Speech.Processing-Wiley-ISTE.2009.pdf)
+
+
+
+[Uday Kamath, John Liu, James Whitaker - Deep Learning for NLP and Speech Recognition-Springer International Publishing (2019).pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995692/Uday.Kamath.John.Liu.James.Whitaker.-.Deep.Learning.for.NLP.and.Speech.Recognition-Springer.International.Publishing.2019.pdf)
