@@ -15,3 +15,15 @@ https://uclanlp.github.io/CS269-17/overview
 
 https://courses.cs.washington.edu/courses/csep517/21wi/
 
+https://dijkstra.eecs.umich.edu/eecs498/lectures/
+
+https://www.cs.princeton.edu/courses/archive/spring20/cos598C/
+
+https://www.cs.utexas.edu/~mooney/cs388/
+
+https://web.stanford.edu/~jurafsky/slp3/
+
+
+## Books
+
+
