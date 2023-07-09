@@ -26,4 +26,6 @@ https://web.stanford.edu/~jurafsky/slp3/
 
 ## Books
 
+[Jufrasky_2nd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994888/Jufrasky_2nd_edition.pdf)
 
+[Jufrasky_3rd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994889/Jufrasky_3rd_edition.pdf)
