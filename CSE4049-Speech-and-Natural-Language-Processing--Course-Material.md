@@ -29,6 +29,8 @@ https://www.deepmind.com/learning-resources/deep-learning-lecture-series-2020
 
 https://github.com/oxford-cs-deepnlp-2017/lectures
 
+https://www.cs.cornell.edu/courses/cs4740/2022fa/schedule.html
+
 ## Books
 
 [Jurafsky_2nd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994895/Jurafsky_2nd_edition.pdf)
