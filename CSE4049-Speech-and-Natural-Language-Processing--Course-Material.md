@@ -25,6 +25,8 @@ https://web.stanford.edu/~jurafsky/slp3/
 
 https://github.com/amanjeetsahu/Natural-Language-Processing-Specialization/tree/master
 
+https://www.deepmind.com/learning-resources/deep-learning-lecture-series-2020
+
 ## Books
 
 [Jurafsky_2nd_edition.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11994895/Jurafsky_2nd_edition.pdf)
