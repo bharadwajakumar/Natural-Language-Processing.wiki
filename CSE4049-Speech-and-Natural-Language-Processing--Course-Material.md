@@ -23,6 +23,7 @@ https://www.cs.utexas.edu/~mooney/cs388/
 
 https://web.stanford.edu/~jurafsky/slp3/
 
+https://github.com/amanjeetsahu/Natural-Language-Processing-Specialization/tree/master
 
 ## Books
 
