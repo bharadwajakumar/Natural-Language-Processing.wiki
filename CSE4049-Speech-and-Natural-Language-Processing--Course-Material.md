@@ -47,3 +47,13 @@ http://introtodeeplearning.com/
 [Uday Kamath, John Liu, James Whitaker - Deep Learning for NLP and Speech Recognition-Springer International Publishing (2019).pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/11995692/Uday.Kamath.John.Liu.James.Whitaker.-.Deep.Learning.for.NLP.and.Speech.Recognition-Springer.International.Publishing.2019.pdf)
 
 [Handbook-of-nlp.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Handbook-of-nlp.pdf)
+
+
+## Materials
+
+
+[sentence_boundary_segmentation_model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225589/sentence_boundary_segmentation_model.pdf)
+
+[NLP_handout_1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225624/NLP_handout_1.pdf)
+
+[nlp-book_knm.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225626/nlp-book_knm.pdf)
