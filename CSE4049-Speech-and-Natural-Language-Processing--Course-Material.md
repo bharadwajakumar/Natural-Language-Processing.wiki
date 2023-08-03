@@ -51,9 +51,19 @@ http://introtodeeplearning.com/
 
 ## Materials
 
-
-[sentence_boundary_segmentation_model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225589/sentence_boundary_segmentation_model.pdf)
-
 [NLP_handout_1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225624/NLP_handout_1.pdf)
 
 [nlp-book_knm.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225626/nlp-book_knm.pdf)
+
+[sentence_boundary_segmentation_model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225589/sentence_boundary_segmentation_model.pdf)
+
+[corpora-analysis.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246216/corpora-analysis.pdf)
+
+https://www.geeksforgeeks.org/introduction-to-stemming/
+
+https://iq.opengenus.org/porter-stemmer/
+
+https://www.mygreatlearning.com/blog/pos-tagging/
+
+[HMM Model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HMM.Model.pdf)
+
