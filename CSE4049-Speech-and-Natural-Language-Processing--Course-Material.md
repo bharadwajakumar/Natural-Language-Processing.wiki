@@ -49,6 +49,11 @@ http://introtodeeplearning.com/
 [Handbook-of-nlp.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12170588/Handbook-of-nlp.pdf)
 
 
+## Course Plan
+
+[CSE4049_SNLP_Course_plan.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404433/CSE4049_SNLP_Course_plan.pdf)
+
+
 ## Materials
 
 [NLP_handout_1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12225624/NLP_handout_1.pdf)
