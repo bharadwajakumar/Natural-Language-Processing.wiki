@@ -72,3 +72,6 @@ https://www.mygreatlearning.com/blog/pos-tagging/
 
 [HMM Model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HMM.Model.pdf)
 
+[wordembedding-2.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404445/wordembedding-2.pdf)
+
+[wordembedding-1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404446/wordembedding-1.pdf)
