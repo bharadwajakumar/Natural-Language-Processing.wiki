@@ -99,3 +99,14 @@ https://towardsdatascience.com/conditional-random-fields-explained-e5b8256da776
 [Bayes_classifier.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Bayes_classifier.pdf)
 
 
+
+
+
+https://towardsdatascience.com/understanding-encoder-decoder-sequence-to-sequence-model-679e04af4346
+
+https://www.kaggle.com/code/rahulagg/sentiment-analysis-using-rnn
+
+https://towardsdatascience.com/neural-machine-translation-15ecf6b0b
+
+https://www.scaler.com/topics/deep-learning/attention-mechanism-deep-learning/
+
