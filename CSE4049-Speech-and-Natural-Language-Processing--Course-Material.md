@@ -77,12 +77,19 @@ https://www.geeksforgeeks.org/introduction-to-stemming/
 
 https://iq.opengenus.org/porter-stemmer/
 
+
+
 https://www.mygreatlearning.com/blog/pos-tagging/
 
 [HMM Model.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12246221/HMM.Model.pdf)
 
 [Unsupervised Segmentation of Words into Morphemes.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545560/Unsupervised.Segmentation.of.Words.into.Morphemes.pdf)
 
+[POS Tagging.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545572/POS.Tagging.pdf)
+
+https://blog.echen.me/2012/01/03/introduction-to-conditional-random-fields/
+
+https://towardsdatascience.com/conditional-random-fields-explained-e5b8256da776
 
 
 [wordembedding-2.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404445/wordembedding-2.pdf)
