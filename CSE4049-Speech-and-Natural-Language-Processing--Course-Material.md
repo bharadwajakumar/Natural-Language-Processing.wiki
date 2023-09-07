@@ -84,3 +84,7 @@ https://www.mygreatlearning.com/blog/pos-tagging/
 [wordembedding-2.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404445/wordembedding-2.pdf)
 
 [wordembedding-1.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404446/wordembedding-1.pdf)
+
+[Bayes_classifier.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12545401/Bayes_classifier.pdf)
+
+
