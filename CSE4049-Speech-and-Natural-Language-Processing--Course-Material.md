@@ -52,6 +52,12 @@ http://introtodeeplearning.com/
 
 [CSE4049_syllabus.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404456/CSE4049_syllabus.pdf)
 
+
+## CAT-1 Topics
+ 
+[CAT-1_topics.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12544017/CAT-1_topics.pdf)
+
+
 ## Course Plan
 
 [CSE4049_SNLP_Course_plan.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12404433/CSE4049_SNLP_Course_plan.pdf)
