@@ -110,3 +110,13 @@ https://towardsdatascience.com/neural-machine-translation-15ecf6b0b
 
 https://www.scaler.com/topics/deep-learning/attention-mechanism-deep-learning/
 
+
+## Practicals
+
+Encoder-decoder with attention for Machine Translation:  https://github.com/tensorflow/workshops/blob/master/kdd2019/colab/Neural%20Machine%20Translation%20with%20Attention.ipynb
+
+Neural Machine translation with Transformers:  https://www.tensorflow.org/text/tutorials/transformer
+
+
+
+
