@@ -110,6 +110,20 @@ https://towardsdatascience.com/neural-machine-translation-15ecf6b0b
 
 https://www.scaler.com/topics/deep-learning/attention-mechanism-deep-learning/
 
+https://medium.com/analytics-vidhya/question-answering-system-with-bert-ebe1130f8def
+
+https://360digitmg.com/blog/bert-variants-and-their-differences
+
+https://towardsdatascience.com/transformers-141e32e69591
+
+
+[22_select.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12877417/22_select.pdf)
+
+https://www.ling.upenn.edu/~beatrice/syntax-textbook/box-thematic.html
+
+https://www.scaler.com/topics/nlp/fine-tuning-bert/
+
+
 
 ## Practicals
 
