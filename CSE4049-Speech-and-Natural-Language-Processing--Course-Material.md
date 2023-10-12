@@ -57,6 +57,10 @@ http://introtodeeplearning.com/
  
 [CAT-1_topics.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12544017/CAT-1_topics.pdf)
 
+## CAT-2 Topics
+
+[CAT-2_topics.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/12877705/CAT-2_topics.pdf)
+
 
 ## Course Plan
 
