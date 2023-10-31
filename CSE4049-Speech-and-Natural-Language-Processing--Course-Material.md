@@ -136,5 +136,13 @@ Encoder-decoder with attention for Machine Translation:  https://github.com/tens
 Neural Machine translation with Transformers:  https://www.tensorflow.org/text/tutorials/transformer
 
 
+## Speech Processing
 
+https://speechprocessingbook.aalto.fi/index.html
+
+https://en.wikipedia.org/wiki/Voice_activity_detection
+
+https://www.ee.columbia.edu/~dpwe/resources/matlab/chroma-ansyn/
+
+https://en.wikipedia.org/wiki/Timbre
 
