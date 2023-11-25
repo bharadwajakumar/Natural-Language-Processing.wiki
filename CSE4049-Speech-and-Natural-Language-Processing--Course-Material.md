@@ -146,3 +146,7 @@ https://www.ee.columbia.edu/~dpwe/resources/matlab/chroma-ansyn/
 
 https://en.wikipedia.org/wiki/Timbre
 
+https://maelfabien.github.io/machinelearning/speech_reco/#
+
+
+
