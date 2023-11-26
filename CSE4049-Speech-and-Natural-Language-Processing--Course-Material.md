@@ -149,4 +149,8 @@ https://en.wikipedia.org/wiki/Timbre
 https://maelfabien.github.io/machinelearning/speech_reco/#
 
 
+https://towardsdatascience.com/breakthroughs-in-speech-recognition-achieved-with-the-use-of-transformers-6aa7c5f8cb02
+
+[2303.11607_2.pdf](https://github.com/bharadwajakumar/Natural-Language-Processing/files/13467369/2303.11607_2.pdf)
+
 
